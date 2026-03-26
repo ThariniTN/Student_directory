@@ -1,9 +1,9 @@
-package com.wipro.hr.io;
-import java.io.*;
+package com.wipro.hr.ems;
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.ObjectInputStream;
 import java.util.ArrayList;
 import java.util.List;
-
-import com.wipro.hr.ems.Student;
 public class StudentLoad {
 	   private static final String file_name = "students.ser";
 
